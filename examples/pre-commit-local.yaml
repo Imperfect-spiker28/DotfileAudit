@@ -1,0 +1,8 @@
+repos:
+  - repo: local
+    hooks:
+      - id: dotfileaudit
+        name: DotfileAudit
+        entry: pytest -q
+        language: system
+        pass_filenames: false
